@@ -41,7 +41,7 @@ Extending the tool to another standard is therefore mostly a matter of parameter
 | Module | Supported workflow |
 | --- | --- |
 | Horizontal geometry | Horizontal curves, spiral transitions, superelevation, lane widening and sight-distance checks. |
-| Vertical geometry | Grades, crest and sag curves, stopping sight distance, curve length and the K value. |
+| Vertical geometry | Grades, crest and sag curves, stopping sight distance, curve length (including the absolute minimum L<sub>min</sub> = 0.6 V check) and the K value. |
 | Speed-change lanes | Acceleration and deceleration lanes, taper and full-width lengths, grade adjustment and a dimensioned schematic layout. |
 | Design context | Brazilian references for rural highways, urban highway sections and intersections or ramps, depending on the module. |
 | Results and review | Summary panels, detailed calculation rows with references, and review indicators. |
@@ -82,7 +82,8 @@ Inputs: V = 80 km/h, incoming grade +2.0 %, outgoing grade −2.5 %.
 | Stopping sight distance, increasing direction (approach grade +2.0 %) | 0.7 × 80 + 80² / [255 (0.30 + 0.020)] = 134.43 m | 134.43 m |
 | Stopping sight distance, decreasing direction (approach grade +2.5 %) | 0.7 × 80 + 80² / [255 (0.30 + 0.025)] = 133.22 m | 133.22 m |
 | Length for sight distance (S < L) | 4.5 × 134.43² / [200 (√1.10 + √0.15)²] = 197.16 m | 197.16 m |
-| Adopted length | Greater of 197.16 m and the 48 m operational minimum, rounded up to 5 m | 200 m |
+| Absolute minimum length | L<sub>min</sub> = 0.6 V = 0.6 × 80 = 48 m (2 s perception of the grade change, IPR 706 item 5.5.3.3) | 48 m, OK |
+| Adopted length | Greater of 197.16 m and the 48 m absolute minimum, rounded up to 5 m | 200 m |
 | K value | 200 / 4.5 = 44.44 m/%, above the tabulated minimum of 29 for 80 km/h | 44.44 m/% |
 
 </details>
