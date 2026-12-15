@@ -158,7 +158,7 @@ I am a Brazilian civil engineer with experience in road geometric design and inf
 
 This project brings together my road design background and my growing software development practice. I am interested in opportunities in road design, digital engineering and automation for transportation infrastructure, including international roles and relocation.
 
-[LinkedIn](https://www.linkedin.com/in/filipe-b-6b13359a/) · [GitHub](https://github.com/TheVoidDweller) · [Live application](https://memoria-geometrica-dnit.projetos-rodoviarios.workers.dev/)
+[LinkedIn](https://www.linkedin.com/in/filipe-b-6b13359a/) · [GitHub](https://github.com/filipeberbert) · [Live application](https://memoria-geometrica-dnit.projetos-rodoviarios.workers.dev/)
 
 ## Feedback
 
